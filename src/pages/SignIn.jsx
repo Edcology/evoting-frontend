@@ -7,7 +7,7 @@ import { useAuth } from '../hooks/useAuth'
 
 const SignIn = () => {
     const [formData, setFormData] = useState({
-        username: "",
+        identifier: "",
         password: ""
     })
     const [clicked, setClicked] = useState(false)
@@ -46,8 +46,8 @@ const SignIn = () => {
         </div>
         <form onSubmit={handleSubmit} className='flex flex-col gap-4 px-4 mt-8'>
             {error && <p className='text-red-500 text-center'>{error}</p>}
-            <label htmlFor="username" className='grid font-medium'>Matric No
-                <input className='w-full bg-[#F6F6F6] focus:outline-none py-2 rounded-3xl px-3' type="text" placeholder='e.g 20210294***' value={formData.username} onChange={(e) => setFormData({...formData, username: e.target.value})} required />
+            <label htmlFor="identifier" className='grid font-medium'>Matric No
+                <input className='w-full bg-[#F6F6F6] focus:outline-none py-2 rounded-3xl px-3' type="text" placeholder='e.g 20210294***' value={formData.identifier} onChange={(e) => setFormData({...formData, identifier: e.target.value})} required />
             </label>
             <label htmlFor="password" className='grid font-medium relative'>Password
                 <input className='w-full bg-[#F6F6F6] focus:outline-none py-2 rounded-3xl px-3' type={clicked ? "text" : "password"} placeholder='***********' value={formData.password} onChange={(e) => setFormData({...formData, password: e.target.value})} required />
