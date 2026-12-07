@@ -1,12 +1,29 @@
-# React + Vite
+# CSVote – Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+CSVote is a blockchain-based e-voting system for department elections, built as my final-year project at Tai Solarin Federal University of Education. Votes are recorded on the Solana blockchain, so results are transparent and cannot be changed once cast.
 
-Currently, two official plugins are available:
+This repository contains the **React frontend**, where students log in with their matriculation number and cast their votes. The blockchain is hidden from voters: they don't need a crypto wallet or any knowledge of Web3.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Related repositories
+- Backend (Node.js): https://github.com/Edcology/evoting-backend
+- Smart contract (Rust, Anchor): https://github.com/Edcology/evoting-smart-contract
 
-## Expanding the ESLint configuration
+## Tech stack
+- React
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Getting started
+```bash
+git clone https://github.com/Edcology/evoting-frontend.git
+cd evoting-frontend
+npm install
+npm start   # or: npm run dev
+```
+Set the backend API URL in a `.env` file (see `.env.example`).
+
+## Screenshots
+<img width="464" height="679" alt="image" src="https://github.com/user-attachments/assets/ec03e5e1-7fd0-4bd6-800e-649bb8bc28e9" />
+<img width="479" height="678" alt="image" src="https://github.com/user-attachments/assets/0fa28fc5-1b8b-499d-9d81-d6e8660432d8" />
+
+
+## Author
+Gbolahan Edward Awofala
